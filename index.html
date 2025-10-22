@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="music-player">
+      <div class="album-cover-container">
+        <img
+          alt="Album cover with a rose in the center"
+          class="album-cover"
+          src="assets/images/track1.png"
+        />
+        <div class="menu-icon">
+          <i><img src="assets/icons/menu.png" width="24"></i>
+        </div>
+        <div class="play-pause-icon">
+          <i><img src="assets/icons/pause.png" class="play-pause-img"></i>
+        </div>
+      </div>
+      <div class="track-info">
+        <div class="track-controls">
+          <i><img src="assets/icons/previous.png" width="30" class="previous-button"></i>
+          <div class="track-details">
+            <h3>Zormizor(Asabone)</h3>
+            <p>DopeNation</p>
+          </div>
+          <i><img src="assets/icons/forward.png" width="30" class="next-button"></i>
+        </div>
+        <div class="volume-control">
+          <input class="volume-slider" type="range" max="100" value="30" />
+        </div>
+      </div>
+    </div>
+    <audio id="audio-player" src="assets/tracks/track1.mp3" preload="auto"></audio>
+  </body>
+  <script src="assets/script/script.js"></script>
+</html>
